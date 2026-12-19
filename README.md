@@ -11,7 +11,7 @@ Independent, source-linked decision-support prototype for fleet, policy and infr
 | Decision gate | Research evidence |
 |---|---|
 | Operating authority | VA General Assembly and DMV; December 2026 CTB recommendations (not enacted authorization); DC and MD testing processes; PA HAV certification and passenger-service licensing |
-| Curb & right-of-way | Va. Code § 46.2-1220, VDOT permit jurisdiction, DC passenger loading rules, Fredericksburg time-dependent parking Fairfax road-centerline GIS, PA highway occupancy and Philadelphia curb guidance |
+| Curb & right-of-way | Va. Code § 46.2-1220, VDOT permit jurisdiction, DC passenger loading rules, Fredericksburg time-dependent parking, Fairfax road-centerline GIS, PA highway occupancy and Philadelphia curb guidance |
 | Site & electrical | Local zoning/permit evidence, Philadelphia charger permits, utility coordination and fleet load inputs |
 | Operations & reporting | FCC/PBDA availability versus measured connectivity, PennDOT and NHTSA reporting applicability |
 
