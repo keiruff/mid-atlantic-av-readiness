@@ -5,7 +5,7 @@
 })(typeof globalThis === 'object' ? globalThis : this, function () {
   'use strict';
   const fields = ['id','region','location','category','status','kind','title','evidence','next','source','url','sourceType','authority','gate','deliverable','reviewedOn'];
-  const regions = ['VA','DC','MD','US'];
+  const regions = ['VA','DC','MD','PA','US'];
   const categories = ['Policy & testing','Right-of-way','Curb access & GIS','Charging & site','Power & connectivity','Safety reporting'];
   const gates = ['Operating authority','Curb & right-of-way','Site & electrical','Operations & reporting'];
   function validate(records) {

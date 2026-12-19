@@ -1,6 +1,6 @@
 {
   "name": "mid-atlantic-av-readiness",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "description": "Source-linked autonomous mobility readiness evidence prototype",
   "scripts": {

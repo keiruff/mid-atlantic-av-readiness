@@ -4,18 +4,18 @@
 
 [![Validate readiness evidence](https://github.com/keiruff/mid-atlantic-av-readiness/actions/workflows/validate.yml/badge.svg)](https://github.com/keiruff/mid-atlantic-av-readiness/actions/workflows/validate.yml)
 
-Independent, source-linked decision-support prototype for fleet, policy and infrastructure teams evaluating autonomous mobility in **Virginia, Washington, D.C., and Maryland**. Developed by CivicSpan Technologies LLC DBA CivicSpan IT Group, a Fredericksburg-based engineering IT practice led by a former VDOT design technology specialist.
+Independent, source-linked decision-support prototype for fleet, policy and infrastructure teams evaluating autonomous mobility in **Virginia, Washington, D.C., Maryland, and Pennsylvania**. Developed by CivicSpan Technologies LLC DBA CivicSpan IT Group, a Fredericksburg-based engineering IT practice led by a former VDOT design technology specialist.
 
 ## What it answers
 
 | Decision gate | Research evidence |
 |---|---|
-| Operating authority | VA General Assembly and DMV; December 2026 CTB recommendations (not enacted authorization); DC and MD testing processes |
-| Curb & right-of-way | Va. Code § 46.2-1220, VDOT permit jurisdiction, DC passenger loading rules, Fredericksburg time-dependent parking and Fairfax road-centerline GIS |
-| Site & electrical | Local zoning/permit evidence, utility coordination and fleet load inputs |
-| Operations & reporting | FCC availability versus measured connectivity, NHTSA reporting applicability |
+| Operating authority | VA General Assembly and DMV; December 2026 CTB recommendations (not enacted authorization); DC and MD testing processes; PA HAV certification and passenger-service licensing |
+| Curb & right-of-way | Va. Code § 46.2-1220, VDOT permit jurisdiction, DC passenger loading rules, Fredericksburg time-dependent parking Fairfax road-centerline GIS, PA highway occupancy and Philadelphia curb guidance |
+| Site & electrical | Local zoning/permit evidence, Philadelphia charger permits, utility coordination and fleet load inputs |
+| Operations & reporting | FCC/PBDA availability versus measured connectivity, PennDOT and NHTSA reporting applicability |
 
-The 23 curated evidence records were reviewed December 19, 2026. Click any gate, filter by jurisdiction/workstream/keyword, follow the source, mark research reviewed locally, or export a filtered CSV. The [curb inventory](curb-access-inventory.csv) and [depot intake](depot-site-intake.csv) are unpopulated field templates for authorized site-specific work.
+The 32 curated evidence records were reviewed December 19, 2026. Click any gate, filter by jurisdiction/workstream/keyword, follow the source, mark research reviewed locally, or export a filtered CSV. The [curb inventory](curb-access-inventory.csv) and [depot intake](depot-site-intake.csv) are unpopulated field templates for authorized site-specific work.
 
 ## Run locally
 
@@ -33,7 +33,7 @@ Node 22+ is required only for development/tests. The public Pages demo does not 
 - `evidence.json`: canonical evidence, authority, scope, status, source and verification step.
 - `evidence-model.js`: shared schema validation, filtering and CSV generation.
 - `evidence.generated.js`: generated, offline-capable browser dataset.
-- `evidence.test.cjs`: schema, invalid-data, filtering, coverage, policy-status, CSV and drift tests.
+- `evidence.test.cjs`: schema, invalid-data, filtering, coverage, policy-status, CSV, Pennsylvania gate coverage and drift tests.
 - `.github/workflows/validate.yml`: dependency-free continuous validation on pushes and pull requests.
 - `decision-brief.md`: decision gates and handoff artifacts.
 

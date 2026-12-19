@@ -30,3 +30,11 @@ test('browser data is exactly consistent with canonical JSON',()=>{
   const ctx={};vm.createContext(ctx);vm.runInContext(fs.readFileSync(require.resolve('./evidence.generated.js'),'utf8'),ctx);
   assert.equal(JSON.stringify(ctx.CIVICSPAN_EVIDENCE),JSON.stringify(records));
 });
+
+test('Pennsylvania spans all decision gates and separates certification from passenger service',()=>{
+  const pa=model.filter(records,{region:'PA'});
+  assert.equal(pa.length,9);
+  for(const gate of model.gates) assert.ok(pa.some(r=>r.gate===gate),gate);
+  assert.equal(model.filter(records,{region:'PA',q:'passenger-service authority'})[0].id,'pa-passenger-service');
+  assert.equal(pa.find(r=>r.id==='pa-passenger-service').kind,'verify');
+});

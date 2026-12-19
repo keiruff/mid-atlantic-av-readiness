@@ -1,10 +1,14 @@
 # Fleet & policy decision brief
 
-**Scope:** Virginia (Fredericksburg, Spotsylvania, Fairfax and Richmond), Washington, D.C., Maryland, and selected federal dependencies. Evidence reviewed 2026-12-19; this is a research workflow, not a compliance opinion or operating plan.
+**Scope:** Virginia (Fredericksburg, Spotsylvania, Fairfax and Richmond), Washington, D.C., Maryland, Pennsylvania, and selected federal dependencies. Evidence reviewed 2026-12-19; this is a research workflow, not a compliance opinion or operating plan.
 
 ## Time-sensitive Virginia policy
 
 The December 2026 Commonwealth Transportation Board [briefing](https://townhall.virginia.gov/L/GetFile.cfm?File=Meeting%5C78%5C44399%5CAgenda_VDOT_new_v1.pdf#page=198) describes the working group's recommendation to pursue commercial Level 4 automated driving system legislation with DMV oversight. Some issues did not reach consensus. Review enacted/effective changes in the 2027 legislative session and seek agency confirmation; do not infer the state has approved commercial driverless service. [2025 chapter 498](https://law.lis.virginia.gov/uncodifiedacts/2025/session1/chapter498/) establishes the study; [2026 chapter 738](https://law.lis.virginia.gov/uncodifiedactssub/2026/session1/chapter738/) adds the workforce-impact assessment.
+
+## Pennsylvania: distinct operating and site dependencies
+
+Pennsylvania's [Title 75 Chapter 85](https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/75/00.085..HTM) and [PennDOT certification guidance](https://www.pa.gov/agencies/penndot/research-planning-and-innovation/automated-vehicle/av-operations-in-pa) establish a pathway for highly automated vehicle testing and operation. Confirm the specific certificate and separate passenger-service authorization under § 8509 where applicable. Check state highway occupancy permits, municipality-specific depot land use and curb rules, Philadelphia charging permits, actual utility capacity, provider-confirmed connectivity, and reporting obligations before closing any gate. No operator-specific approval is represented.
 
 ## Decision gates and acceptance evidence
 
