@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or its evidence register, please cite this release."
+title: "Mid-Atlantic AV Readiness"
+type: software
+authors:
+  - family-names: Ruffner
+    given-names: "Keisha L."
+    orcid: "https://orcid.org/0009-0003-4380-2281"
+    affiliation: "CivicSpan Technologies LLC DBA CivicSpan IT Group"
+version: "1.0.0"
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/keiruff/mid-atlantic-av-readiness"
+url: "https://keiruff.github.io/mid-atlantic-av-readiness/"
+abstract: "Independent, source-linked software and curated public-source evidence register for autonomous mobility infrastructure readiness in Virginia, Washington, D.C., Maryland, and Pennsylvania, including federal dependencies. Not an authorization or certification."
+keywords:
+  - autonomous vehicles
+  - transportation infrastructure
+  - public policy
+  - permitting
+  - GIS workflows
+  - charging infrastructure
+  - readiness evidence

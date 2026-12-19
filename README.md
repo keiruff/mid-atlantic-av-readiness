@@ -6,6 +6,14 @@
 
 Independent, source-linked decision-support prototype for fleet, policy and infrastructure teams evaluating autonomous mobility in **Virginia, Washington, D.C., Maryland, and Pennsylvania**. Developed by CivicSpan Technologies LLC DBA CivicSpan IT Group, a Fredericksburg-based engineering IT practice led by a former VDOT design technology specialist.
 
+## Institutional release
+
+**[v1.0.0 — Mid-Atlantic Baseline (December 19, 2026)](https://github.com/keiruff/mid-atlantic-av-readiness/releases/tag/v1.0.0)** · [Changelog](CHANGELOG.md) · [Citation metadata](CITATION.cff) · [MIT License](LICENSE) · [Security policy](SECURITY.md)
+
+Cite: Ruffner, Keisha L. (2026). *Mid-Atlantic AV Readiness* (Version 1.0.0) [Software]. CivicSpan Technologies LLC DBA CivicSpan IT Group. https://github.com/keiruff/mid-atlantic-av-readiness/releases/tag/v1.0.0. [ORCID](https://orcid.org/0009-0003-4380-2281).
+
+The MIT license covers CivicSpan's original code and documentation, including original evidence summaries and blank templates; linked third-party source materials, trademarks, external data and rights are not licensed by CivicSpan. The published release includes a ZIP of the decision brief, curb inventory and depot intake templates.
+
 ## What it answers
 
 | Decision gate | Research evidence |
