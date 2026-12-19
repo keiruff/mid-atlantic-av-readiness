@@ -1,0 +1,12 @@
+{
+  "name": "mid-atlantic-av-readiness",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Source-linked autonomous mobility readiness evidence prototype",
+  "scripts": {
+    "build:data": "node build-data.cjs",
+    "check:data": "node build-data.cjs --check",
+    "test": "node --test evidence.test.cjs && npm run check:data"
+  },
+  "engines": { "node": ">=22" }
+}

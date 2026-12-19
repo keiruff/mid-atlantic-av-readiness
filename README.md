@@ -1,28 +1,48 @@
 # Mid-Atlantic AV Readiness
 
-An independent public research prototype by **CivicSpan Technologies LLC DBA CivicSpan IT Group**.
+**[Live tracker — open and test](https://keiruff.github.io/mid-atlantic-av-readiness/)** · [Decision brief](decision-brief.md) · [Evidence JSON](evidence.json) · [CivicSpan IT Group](https://www.civicspanitgroup.com/)
 
-## Purpose
+[![Validate readiness evidence](https://github.com/keiruff/mid-atlantic-av-readiness/actions/workflows/validate.yml/badge.svg)](https://github.com/keiruff/mid-atlantic-av-readiness/actions/workflows/validate.yml)
 
-Make pre-deployment infrastructure and policy research easier to organize across Virginia, Washington, D.C., and Maryland. The tracker does not predict any operator's launch or certify regulatory compliance. Its initial 10 records were researched against official public sources on December 19, 2026.
+Independent, source-linked decision-support prototype for fleet, policy and infrastructure teams evaluating autonomous mobility in **Virginia, Washington, D.C., and Maryland**. Developed by CivicSpan Technologies LLC DBA CivicSpan IT Group, a Fredericksburg-based engineering IT practice led by a former VDOT design technology specialist.
 
-## Use
+## What it answers
 
-Open `index.html` in a modern browser or serve this directory with `python -m http.server 8000`. No npm installation, keys, accounts, external libraries, paid API, server or data collection is required.
+| Decision gate | Research evidence |
+|---|---|
+| Operating authority | VA General Assembly and DMV; December 2026 CTB recommendations (not enacted authorization); DC and MD testing processes |
+| Curb & right-of-way | Va. Code § 46.2-1220, VDOT permit jurisdiction, DC passenger loading rules, Fredericksburg time-dependent parking and Fairfax road-centerline GIS |
+| Site & electrical | Local zoning/permit evidence, utility coordination and fleet load inputs |
+| Operations & reporting | FCC availability versus measured connectivity, NHTSA reporting applicability |
 
-- Filter by jurisdiction, workstream and keyword.
-- Open the cited agency source and verify each record's applicability.
-- Mark records as reviewed (stored locally on the device, not on a server).
-- Export the filtered view as CSV for stakeholder review.
+The 23 curated evidence records were reviewed December 19, 2026. Click any gate, filter by jurisdiction/workstream/keyword, follow the source, mark research reviewed locally, or export a filtered CSV. The [curb inventory](curb-access-inventory.csv) and [depot intake](depot-site-intake.csv) are unpopulated field templates for authorized site-specific work.
 
-## Methodology
+## Run locally
 
-Each entry distinguishes a source-backed observation, evidence status, an open verification step and the originating agency. A published pathway represents an agency process, **not** a permit issuance or permission to operate. Confirm applicable law, project details, and current agency guidance before any deployment. No readiness score or launch prediction is calculated. Research covers selected jurisdictions and topics, not all requirements.
+No paid APIs, external libraries, accounts, backend or npm dependencies. Open `index.html` directly, or serve the repo with `python -m http.server 8000`.
 
-Records are curated in the `records` array in `index.html`. Refresh evidence dates and source links when updating the information; document changes in Git history. Avoid including private information, exact sensitive depot designs, or proprietary vehicle systems.
+```sh
+npm test             # built-in Node tests plus generated-data consistency
+npm run build:data   # regenerate browser dataset after editing canonical JSON
+```
 
-## CivicSpan
+Node 22+ is required only for development/tests. The public Pages demo does not require Node.
 
-Infrastructure IT, engineering technology, documentation, diagnostics, automation and cloud consulting: [civicspanitgroup.com](https://www.civicspanitgroup.com/).
+## Data & engineering
 
-Not affiliated with Tesla or any government agency, vehicle manufacturer or service operator.
+- `evidence.json`: canonical evidence, authority, scope, status, source and verification step.
+- `evidence-model.js`: shared schema validation, filtering and CSV generation.
+- `evidence.generated.js`: generated, offline-capable browser dataset.
+- `evidence.test.cjs`: schema, invalid-data, filtering, coverage, policy-status, CSV and drift tests.
+- `.github/workflows/validate.yml`: dependency-free continuous validation on pushes and pull requests.
+- `decision-brief.md`: decision gates and handoff artifacts.
+
+## Limitations
+
+Source review does not establish site readiness, lawful operation, an issued permit, utility capacity, measured connectivity or any operator's launch plans. A recommendation is not enacted law. GIS centerlines are not curb authorizations. No geofence is certified; no site-level coordinates or proprietary systems are collected. Verify current law, signs, authority, site conditions and written approvals with the responsible entities. This is a selected, manually curated source set—not a comprehensive legal register or live data feed. Browser review checkboxes track research only, never compliance. No affiliation with Tesla or government agencies is implied.
+
+## Work with CivicSpan
+
+CivicSpan can provide scoped, vendor-neutral evidence registers, GIS/document workflows, depot IT assessment and diagnostics, cloud/network inventory and runbook support. Projects require agreed scope and client-provided authorization/resources; no vehicle ownership, speculative equipment purchase or access to proprietary vehicle controls is assumed.
+
+[Contact CivicSpan](https://www.civicspanitgroup.com/contact) · info@civicspanitgroup.com
